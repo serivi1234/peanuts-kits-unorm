@@ -40,3 +40,7 @@ mem_used	0x6000000
 # ---- Shader split ----
 shader_groups	/raw/=raw
 shader_note	Sonic Frontiers shaders (provisional profile)
+
+# ---- Android UNORM rounding ----
+# Requires the Peanuts Native engine support for unorm_tie_rtne (work/unorm-sonic).
+unorm_tie_rtne	on
